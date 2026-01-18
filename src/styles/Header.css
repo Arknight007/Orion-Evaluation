@@ -1,0 +1,77 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    padding: var(--spacing-sm) 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+    position: relative;
+}
+
+.header-left,
+.header-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.header-right {
+    justify-content: flex-end;
+}
+
+.header-center {
+    flex: 2;
+    text-align: center;
+}
+
+.main-logo-img {
+    height: 120px;
+    /* Large size */
+    width: auto;
+    object-fit: contain;
+    margin-bottom: var(--spacing-xs);
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+.sub-title {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    letter-spacing: 0.3em;
+    font-weight: 500;
+}
+
+.logo {
+    height: 50px;
+    object-fit: contain;
+}
+
+.nmims-logo {
+    height: 60px;
+    /* Ensure it's black/dark if the original image is white-transparent, 
+       but assuming the user provided image has dark text or is adaptable.
+       If the image is WHITE text, we need to invert it for the white theme.
+       Let's assume standard logo usage. If it was white-only, filter: invert(1) might be needed.
+    */
+    filter: none;
+}
+
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 1.5rem;
+    }
+
+    .nmims-logo {
+        height: 40px;
+    }
+}

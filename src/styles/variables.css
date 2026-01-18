@@ -1,0 +1,51 @@
+:root {
+  /* Colors - Winter Minimal */
+  --color-bg-deep: #f8fafc;
+  /* Slate 50 */
+  --color-bg-surface: #ffffff;
+  --color-primary: #0f172a;
+  /* Slate 900 */
+  --color-secondary: #0ea5e9;
+  /* Sky 500 - Winter Blue */
+  --color-accent: #38bdf8;
+  /* Sky 400 - Icy Highlight */
+  --color-text-main: #334155;
+  /* Slate 700 */
+  --color-text-muted: #94a3b8;
+  /* Slate 400 */
+  --color-border: #e2e8f0;
+  /* Slate 200 */
+
+  /* Success/Action */
+  --color-success: #10b981;
+  /* Emerald 500 */
+
+  /* Gradients */
+  --gradient-bg: linear-gradient(180deg, #f0f9ff 0%, #f8fafc 100%);
+  /* Subtle Sky to Slate */
+  --gradient-primary: linear-gradient(135deg, #0ea5e9, #0284c7);
+  --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.4) 100%);
+
+  /* Typography */
+  --font-heading: 'Rajdhani', sans-serif;
+  --font-body: 'Outfit', sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+
+  /* Glassmorphism - Frosty */
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.8);
+  --glass-shadow: 0 4px 20px -2px rgba(14, 165, 233, 0.1);
+  --backdrop-blur: blur(16px);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+}
